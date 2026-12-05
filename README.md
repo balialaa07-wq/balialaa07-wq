@@ -12,7 +12,7 @@ Electronics Engineering Student | Embedded Systems & Robotics
 
 ---
 
-## 👨‍💻 About Me
+## 👩‍💻 About Me
 
 - 🎓 Electronics Engineering Student at IGEE.
 - 🤖 Interested in Robotics and Embedded Systems.
