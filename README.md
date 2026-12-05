@@ -44,7 +44,6 @@ Electronics Engineering Student | Embedded Systems & Robotics
 
 - Industrial Robotic Arm – Forward & Inverse Kinematics
 - ECG Monitoring Dashboard 
-- Humanoid Robotic Arm 
 - Smart Street Lighting System 
 - Memory Game 
 
