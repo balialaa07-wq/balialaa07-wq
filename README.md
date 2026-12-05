@@ -1,16 +1,62 @@
-## Hi there 👋
 
-<!--
-**balialaa07-wq/balialaa07-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Alaa 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+Electronics Engineering Student | Embedded Systems & Robotics
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Passionate about building intelligent systems through
+  electronics, programming, and robotics.
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Electronics Engineering Student at IGEE.
+- 🤖 Interested in Robotics and Embedded Systems.
+- ⚡ Exploring IoT and Smart Systems.
+- 💻 Working with C, C++, Arduino and Python.
+- 🚀 Always learning and building new projects.
+
+## 🛠️ Technologies & Tools
+
+**Programming Languages**
+- C
+- C++
+- Python
+- VHDL
+
+**Hardware & Embedded Systems**
+- Arduino
+- ESP32
+- Sensors & Actuators
+- FPGA
+
+**Tools**
+- Git & GitHub
+- VS Code
+- Quartus
+- Arduino IDE
+
+## 🚀 Featured Projects
+
+- Robotic Arm – Forward & Inverse Kinematics
+- ECG Monitoring Dashboard
+- Industrial Machine Monitoring System
+- Smart Street Lighting System
+- Temperature & Humidity Data Logger
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=balialaa07-wq&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=balialaa07-wq&layout=compact&theme=tokyonight)
+
+---
+
+<p align="center">
+  Thanks for visiting my profile! ⭐
+</p>
+
