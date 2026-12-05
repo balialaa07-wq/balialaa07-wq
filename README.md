@@ -17,7 +17,7 @@ Electronics Engineering Student | Embedded Systems & Robotics
 - 🎓 Electronics Engineering Student at IGEE.
 - 🤖 Interested in Robotics and Embedded Systems.
 - ⚡ Exploring IoT and Smart Systems.
-- 💻 Working with C, C++, Arduino and Python.
+- 💻 Working with C, C++, and Python.
 - 🚀 Always learning and building new projects.
 
 ## 🛠️ Technologies & Tools
@@ -42,11 +42,11 @@ Electronics Engineering Student | Embedded Systems & Robotics
 
 ## 🚀 Featured Projects
 
-- Robotic Arm – Forward & Inverse Kinematics
-- ECG Monitoring Dashboard
-- Industrial Machine Monitoring System
-- Smart Street Lighting System
-- Temperature & Humidity Data Logger
+- Industrial Robotic Arm – Forward & Inverse Kinematics
+- ECG Monitoring Dashboard 
+- Humanoid Robotic Arm 
+- Smart Street Lighting System 
+- Memory Game 
 
 ## 📊 GitHub Statistics
 
