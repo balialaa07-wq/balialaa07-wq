@@ -45,7 +45,7 @@ Electronics Engineering Student | Embedded Systems & Robotics
 - Industrial Robotic Arm – Forward & Inverse Kinematics
 - ECG Monitoring Dashboard 
 - Smart Street Lighting System 
-- Memory Game 
+- Memory Game [Memory Game](https://github.com/balialaa07-wq/memory_game) - Arduino memory game with LEDs and a buzzer
 
 ## 📊 GitHub Statistics
 
