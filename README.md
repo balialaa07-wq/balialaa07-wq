@@ -15,7 +15,7 @@ Electronics Engineering Student | Embedded Systems & Robotics
 ## 👩‍💻 About Me
 
 -  Electronics Engineering Student at IGEE.
--  Interested in Robotics and Embedded Systems.
+-  Interested in Robotics , Embedded Systems and Biomedical Engineering.
 -  Exploring IoT and Smart Systems.
 -  Working with C, C++, and Python.
 -  Always learning and building new projects.
@@ -31,6 +31,7 @@ Electronics Engineering Student | Embedded Systems & Robotics
 **Hardware & Embedded Systems**
 - Arduino
 - ESP32
+- STM32
 - Sensors & Actuators
 - FPGA
 
@@ -39,6 +40,7 @@ Electronics Engineering Student | Embedded Systems & Robotics
 - VS Code
 - Quartus
 - Arduino IDE
+  
 
 ##  Featured Projects
 
