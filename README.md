@@ -42,7 +42,7 @@ Electronics Engineering Student | Embedded Systems & Robotics
 
 ##  Featured Projects
 
-- Industrial Robotic Arm – Forward & Inverse Kinematics
+- [Industrial Robotic Arm – Forward & Inverse Kinematics](https://github.com/balialaa07-wq/robotic_arm)  
 - ECG Monitoring Dashboard 
 - Smart Street Lighting System 
 - [Memory Game](https://github.com/balialaa07-wq/memory_game)
